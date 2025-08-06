@@ -1,0 +1,2497 @@
+TY  - JOUR
+TI  - Staggered-grid forward modeling of qP wave in VTI media with improved acoustic approximation
+AU  - Liang Kai
+AU  - Chen Haoran
+AU  - Sun Shangrao
+AU  - Yin Xingyao
+T2  - Oil Geophysical Prospecting
+DA  - 2024///
+PY  - 2024
+VL  - 59
+IS  - 1
+SP  - 89
+EP  - 97
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:7702681
+Y2  - 2024/07/06/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of seismic wave in deep geothermal rock mass
+AU  - Huang Jianping
+AU  - Liu Yinghui
+AU  - Li Wei
+AU  - Zhang Mengbo
+AU  - Wang Yangzhou
+AU  - Yang Yonghong
+T2  - Journal of China University of Petroleum. Edition of Natrual Science
+DA  - 2024///
+PY  - 2024
+VL  - 48
+IS  - 1
+SP  - 63
+EP  - 69
+LA  - en
+SN  - 1673-5005
+AN  - CSCD:7696384
+Y2  - 2024/06/21/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Third order runge-kutta method and wave field simulation based on NAD operator
+AU  - Chen Li
+AU  - Zhang Chaoyuan
+AU  - Zhu Xingwen
+AU  - Li Mengqiao
+T2  - Journal of Chengdu University of Technology. Science & Technonogy Edition
+DA  - 2023///
+PY  - 2023
+VL  - 50
+IS  - 1
+SP  - 122
+EP  - 128
+LA  - en
+SN  - 1671-9727
+AN  - CSCD:7465144
+Y2  - 2023/08/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Research progress of physics-informed neural network in seismic wave modeling
+AU  - Zou Jingbo
+AU  - Liu Cai
+AU  - Zhao Pengfei
+T2  - Progress in Geophysiscs
+DA  - 2023///
+PY  - 2023
+VL  - 38
+IS  - 1
+SP  - 430
+EP  - 448
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:7426406
+Y2  - 2023/06/21/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of first-order velocity-dilatationrotation elastic wave equation with staggered grid
+AU  - Wang Hui
+AU  - He Bingshou
+AU  - Shao Xiangqi
+T2  - Oil Geophysical Prospecting
+DA  - 2022///
+PY  - 2022
+VL  - 57
+IS  - 6
+SP  - 1352
+EP  - 1361
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:7398512
+Y2  - 2023/05/12/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical dispersion suppression based on joint deep learning in the space and wave number domains
+AU  - Zhang Yan
+AU  - Cui Linqi
+AU  - Song Liwei
+AU  - Dong Hongli
+T2  - Oil Geophysical Prospecting
+DA  - 2022///
+PY  - 2022
+VL  - 57
+IS  - 3
+SP  - 510
+EP  - 524
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:7319555
+Y2  - 2023/02/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modeling of elastic wave based on CUDA finite difference method with high order rotating staggered grid
+AU  - Zhao Mingzhe
+AU  - Yang Jun
+AU  - Zhang Lujun
+AU  - Yuan Zhongming
+AU  - Wang Xiangyu
+AU  - Wang Xun
+AU  - Cao Cen
+AU  - Feng Deshan
+T2  - Progress in Geophysiscs
+DA  - 2022///
+PY  - 2022
+VL  - 37
+IS  - 4
+SP  - 1697
+EP  - 1703
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:7308595
+Y2  - 2023/01/15/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of wave equations based on minimum-norm optimization of staggered-grid finitedifference coefficients
+AU  - Tang Chao
+AU  - Wen Xiaotao
+AU  - Wang Wenhua
+T2  - Oil Geophysical Prospecting
+DA  - 2021///
+PY  - 2021
+VL  - 56
+IS  - 5
+SP  - 1039
+EP  - 1047
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:7067050
+Y2  - 2021/12/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Simulation and comparison of seismic wave fields in natural gas hydrate formations
+AU  - Fan Jin
+AU  - Liu Yangting
+AU  - Zhang Xiaobo
+AU  - Liu Kai
+AU  - Zheng Yanpeng
+T2  - Advances in Marine Science
+DA  - 2021///
+PY  - 2021
+VL  - 39
+IS  - 2
+SP  - 290
+EP  - 303
+LA  - en
+SN  - 1671-6647
+AN  - CSCD:6978848
+Y2  - 2021/08/19/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Gaussian-type weighted hybrid absorbing boundary for elastic wave simulation and its acceleration on GPU
+AU  - Wang Shaowen
+AU  - Song Peng
+AU  - Tan Jun
+AU  - Xie Chuang
+AU  - Mao Shibo
+AU  - Wang Qianqian
+T2  - Oil Geophysical Prospecting
+DA  - 2021///
+PY  - 2021
+VL  - 56
+IS  - 3
+SP  - 485
+EP  - 495
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6976776
+Y2  - 2021/08/19/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The application of pml boundary coditions in the simulation of seismic wave by the high-order staggered-grid finite differences at the transversely isotropic media
+AU  - Chen Jie
+AU  - Zhu Shoubiao
+T2  - Seismology and Geology
+DA  - 2020///
+PY  - 2020
+VL  - 42
+IS  - 3
+SP  - 654
+EP  - 669
+LA  - en
+SN  - 0253-4967
+AN  - CSCD:6804597
+Y2  - 2020/12/11/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Parallel optimization of reverse-time migration on staggered grids in pseudo-depth domain
+AU  - Jin Zongwei
+AU  - Huang Jinqiang
+AU  - Wang Ganlu
+AU  - Xia Peng
+AU  - Mu Yuliang
+T2  - Oil Geophysical Prospecting
+DA  - 2020///
+PY  - 2020
+VL  - 55
+IS  - 4
+SP  - 782
+EP  - 792
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6783185
+Y2  - 2020/11/17/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation and analysis of the ultrasonic wave propagation in rock sample
+AU  - Zou Guangui
+AU  - Wang Lifeng
+AU  - Tang Yexiu
+AU  - Li Shengqi
+AU  - She Jiasheng
+T2  - Progress in Geophysiscs
+DA  - 2020///
+PY  - 2020
+VL  - 35
+IS  - 3
+SP  - 1122
+EP  - 1127
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6754751
+Y2  - 2020/09/21/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Simulation efficiency analysis for acoustic wave equation based on matrix finite difference algorithm
+AU  - Dai Zhili
+AU  - Xiang Zhongfu
+AU  - Zhou Hui
+T2  - Journal of Chongqing Jiaotong University. Natural Science
+DA  - 2020///
+PY  - 2020
+VL  - 39
+IS  - 1
+SP  - 67
+EP  - 71
+LA  - en
+SN  - 1674-0696
+AN  - CSCD:6690812
+Y2  - 2020/07/06/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Optimized difference coefficient of staggered compact finite difference scheme and 2D acoustic wave equation numerical simulation
+AU  - Wang Yong
+AU  - Wang Peng
+AU  - Cai Wenjie
+AU  - Gui Zhixian
+T2  - Oil Geophysical Prospecting
+DA  - 2019///
+PY  - 2019
+VL  - 54
+IS  - 5
+SP  - 1034
+EP  - 1045
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6597695
+Y2  - 2019/12/16/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Shale ultrasonic numerical simulation based on the viscoelastic medium wave theory
+AU  - Chen Qiao
+AU  - Xu Fenglin
+AU  - Cheng Liang
+AU  - Liu Hong
+AU  - Jian Xu
+AU  - Zhu Honglin
+AU  - Chen Jilong
+T2  - Natural Gas Industry
+DA  - 2019///
+PY  - 2019
+VL  - 39
+IS  - 6
+SP  - 63
+EP  - 70
+LA  - en
+SN  - 1000-0976
+AN  - CSCD:6528876
+Y2  - 2019/09/09/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of 2D seismic wavefield using fifth-point eighth-order super compact difference scheme
+AU  - Zhou Chengyao
+AU  - Wang Yong
+AU  - Cai Weixiang
+AU  - Gui Zhixian
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2019///
+PY  - 2019
+VL  - 58
+IS  - 2
+SP  - 176
+EP  - 186
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:6461660
+Y2  - 2019/06/10/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Response analysis of shale bedding structure to ultrasonic characteristics and its application
+AU  - Xu Fenglin
+AU  - Chen Qiao
+AU  - Zhu Honglin
+AU  - Wang Dan
+AU  - Chen Jilong
+AU  - Liu Pu
+AU  - Yao Guanghua
+AU  - Zhang Kuo
+AU  - Huo Zhenyong
+T2  - Petroleum Exploration and Development
+CN  - 1
+DA  - 2019///
+PY  - 2019
+DP  - 8.0 (Q1)
+VL  - 46
+IS  - 1
+SP  - 79
+EP  - 88
+LA  - en
+SN  - 1000-0747
+AN  - CSCD:6413326
+Y2  - 2019/06/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Three-dimensional elastic wave forward modeling in orthorhombic media based on least squares
+AU  - Du Zeyuan
+AU  - Wu Guochen
+AU  - Li Yusheng
+T2  - Progress in Geophysiscs
+DA  - 2019///
+PY  - 2019
+VL  - 34
+IS  - 1
+SP  - 69
+EP  - 79
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6439640
+Y2  - 2019/06/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Multiscale time domain full waveform inversion based on cubic convolution interpolation
+AU  - Cheng Jingwang
+AU  - Chang Suoliang
+AU  - Zhang Youyuan
+T2  - Journal of China Coal Society
+DA  - 2018///
+PY  - 2018
+VL  - 43
+IS  - 12
+SP  - 3480
+EP  - 3487
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:6429420
+Y2  - 2019/06/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Study on the influence of shallow heterogeneity on deep reflection signal
+AU  - He Youjuan
+AU  - Gui Zhixian
+AU  - Gao Gang
+AU  - Wang Peng
+AU  - Zhu Jun
+T2  - Progress in Geophysiscs
+DA  - 2018///
+PY  - 2018
+VL  - 33
+IS  - 6
+SP  - 2324
+EP  - 2329
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6396254
+Y2  - 2019/06/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of 2D visco-acoustic wave equation with an optimized combined compact difference scheme
+AU  - Wang Yong
+AU  - Xu Youde
+AU  - Gao Gang
+AU  - Gui Zhixian
+AU  - Chen Ying
+AU  - Wang Yanan
+T2  - Oil Geophysical Prospecting
+DA  - 2018///
+PY  - 2018
+VL  - 53
+IS  - 6
+SP  - 1152
+EP  - 1164
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6377114
+Y2  - 2019/02/05/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic wave finite difference forward modeling in horizontal layered viscoelastic medium of sea floor
+AU  - Xi Jianjun
+AU  - Zeng Zhaofa
+AU  - Wang Zhejiang
+AU  - Li Shaojie
+AU  - Yuan Shuhai
+AU  - Wang Yanbing
+T2  - Progress in Geophysiscs
+DA  - 2018///
+PY  - 2018
+VL  - 33
+IS  - 3
+SP  - 1282
+EP  - 1288
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6270788
+Y2  - 2018/09/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modeling and analysis of the seismic multiple for the coal-bearing formation in huhehu fault depression
+AU  - Chen Hongzhu
+T2  - Petroleum Geology & Oilfield Development in Daqing
+DA  - 2018///
+PY  - 2018
+VL  - 37
+IS  - 3
+SP  - 131
+EP  - 136
+LA  - en
+SN  - 1000-3754
+AN  - CSCD:6261563
+Y2  - 2018/09/03/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Multicomponent joint reverse time migration based on first order velocity-dilatation-rotation equations
+AU  - Li Kairui
+AU  - He Bingshou
+AU  - Hu Nan
+T2  - Journal of China Coal Society
+DA  - 2018///
+PY  - 2018
+VL  - 43
+IS  - 4
+SP  - 1072
+EP  - 1082
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:6237864
+Y2  - 2018/07/30/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Pure quasi-P wave stable simulation in complex TTI media
+AU  - Hu Shuhua
+AU  - Wang Yuchao
+AU  - Liu Wenqing
+AU  - Zhou Yang
+T2  - Oil Geophysical Prospecting
+DA  - 2018///
+PY  - 2018
+VL  - 53
+IS  - 2
+SP  - 280
+EP  - 287
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6221177
+Y2  - 2018/07/09/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modeling of fracture parameters in coal reservoir
+AU  - Shi Suzhen
+AU  - Liu Dongyang
+AU  - Zhao Tailang
+T2  - Journal of China Coal Society
+DA  - 2018///
+PY  - 2018
+VL  - 43
+IS  - 3
+SP  - 784
+EP  - 792
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:6214496
+Y2  - 2018/07/03/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Staggered grid finite difference numerical simulation of two-phase isotropic medium elastic wave based on biot theory
+AU  - Duan Yanwen
+AU  - Wang Ting
+AU  - Wang Yong
+T2  - Progress in Geophysiscs
+DA  - 2018///
+PY  - 2018
+VL  - 33
+IS  - 1
+SP  - 187
+EP  - 196
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6193439
+Y2  - 2018/06/08/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modeling by optimized equivalent staggered-grid finite-difference method for time-space domain
+AU  - Yong Peng
+AU  - Huang Jianping
+AU  - Li Zhenchun
+AU  - Li Qingyang
+AU  - Liu Peijun
+AU  - Yang Mingwei
+AU  - Yuan Shuangqi
+AU  - Ren Yingjun
+T2  - Journal of China University of Petroleum. Edition of Natrual Science
+DA  - 2017///
+PY  - 2017
+VL  - 41
+IS  - 6
+SP  - 71
+EP  - 79
+LA  - en
+SN  - 1673-5005
+AN  - CSCD:6141181
+Y2  - 2018/03/29/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of elastic wave separation in 2Disotropic medium with the optimal nearly-analytic discretization
+AU  - Wang Yong
+AU  - Duan Yanwen
+AU  - Wang Ting
+AU  - Gui Zhixian
+AU  - Gao Gang
+T2  - Oil Geophysical Prospecting
+DA  - 2017///
+PY  - 2017
+VL  - 52
+IS  - 3
+SP  - 458
+EP  - 467
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6202265
+Y2  - 2018/05/24/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Parallel large-scale variable grid 3Dseismic wave modeling
+AU  - Cai Zhicheng
+AU  - Gu Hanming
+AU  - Cheng Jingwang
+AU  - Liu Chuncheng
+AU  - Liu Zhibin
+AU  - Liu Shaoyong
+T2  - Oil Geophysical Prospecting
+DA  - 2017///
+PY  - 2017
+VL  - 52
+IS  - 3
+SP  - 468
+EP  - 476
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6202266
+Y2  - 2018/05/24/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Vector field dot product cross-correlation imaging based on 3D elastic wave separation
+AU  - Wang Pengfei
+AU  - He Bingshou
+T2  - Oil Geophysical Prospecting
+DA  - 2017///
+PY  - 2017
+VL  - 52
+IS  - 3
+SP  - 477
+EP  - 483
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:6202267
+Y2  - 2018/05/24/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Research on the amplitude-preserving separation method of 3D isotropic medium vector wavefield
+AU  - Hu Nan
+AU  - He Bingshou
+T2  - Journal of China Coal Society
+DA  - 2017///
+PY  - 2017
+VL  - 42
+IS  - 9
+SP  - 2420
+EP  - 2426
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:6088234
+Y2  - 2018/01/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Parallel optimization design method for seismic forward modeling numerical simulation calculation
+AU  - Yang Shangqin
+T2  - Progress in Geophysiscs
+DA  - 2017///
+PY  - 2017
+VL  - 32
+IS  - 3
+SP  - 1290
+EP  - 1296
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:6027384
+Y2  - 2017/11/03/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation and the wave field characteristics analysis of viscoelastic acoustic wave equation based on the nearly-analytic discrete method
+AU  - Wang Yong
+AU  - Duan Yanwen
+AU  - Wang Ting
+AU  - Gui Zhixian
+AU  - Gao Gang
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2017///
+PY  - 2017
+VL  - 56
+IS  - 3
+SP  - 362
+EP  - 372
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:5994427
+Y2  - 2017/08/17/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Pseudo spectrum method of first-order acoustic wave equation finite-difference schemes with fourth-order time difference accuracy
+AU  - Tang Huaigu
+AU  - He Bingshou
+T2  - Oil Geophysical Prospecting
+DA  - 2017///
+PY  - 2017
+VL  - 52
+IS  - 1
+SP  - 71
+EP  - 80
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:5949054
+Y2  - 2017/06/15/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Lebedev grid finite-difference modeling for irregular free-surface and stability analysis based on M-PML boundary condition
+AU  - Huang Jianping
+AU  - Yang Yu
+AU  - Li Zhenchun
+AU  - Tian Kun
+AU  - Li Qingyang
+T2  - Journal of China University of Petroleum. Edition of Natrual Science
+DA  - 2016///
+PY  - 2016
+VL  - 40
+IS  - 4
+SP  - 47
+EP  - 56
+LA  - en
+SN  - 1673-5005
+AN  - CSCD:5776677
+Y2  - 2016/11/17/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Using full waveform inversion to improve the accuracy of inverse time migration imaging
+AU  - Yang Xiuchao
+AU  - Lin Niantian
+AU  - Zhang Dong
+AU  - Wen Bo
+AU  - Ning Xuanxuan
+T2  - Progress in Geophysiscs
+DA  - 2016///
+PY  - 2016
+VL  - 31
+IS  - 3
+SP  - 1257
+EP  - 1261
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5754500
+Y2  - 2016/10/20/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Improved runge-kutta method and its wave-field simulation based on NAD operator and FCT technique
+AU  - Zhang Chaoyuan
+T2  - Progress in Geophysiscs
+DA  - 2016///
+PY  - 2016
+VL  - 31
+IS  - 3
+SP  - 1274
+EP  - 1280
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5754503
+Y2  - 2016/10/20/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic modeling in three-dimensional monoclinic fractured media
+AU  - Li Yusheng
+AU  - Wu Guochen
+T2  - Progress in Geophysiscs
+DA  - 2016///
+PY  - 2016
+VL  - 31
+IS  - 2
+SP  - 525
+EP  - 536
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5699808
+Y2  - 2016/07/21/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Stable TTI pseudo-acoustic wave reverse time migration and joint suppression strategy of pseudo-qSV wave
+AU  - Yang Fusen
+AU  - Li Zhenchun
+AU  - Wang Xiaodan
+T2  - Progress in Geophysiscs
+DA  - 2016///
+PY  - 2016
+VL  - 31
+IS  - 1
+SP  - 396
+EP  - 402
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5661838
+Y2  - 2016/06/02/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Reverse-time migration imaging conditions based on poynting vector and directional one-way wave field separating
+AU  - Han Wengong
+AU  - Wang Jiangchuan
+AU  - Li Zhenchun
+AU  - Sun Xiaodong
+AU  - Chen Jing
+T2  - Progress in Geophysiscs
+DA  - 2015///
+PY  - 2015
+VL  - 30
+IS  - 6
+SP  - 2660
+EP  - 2665
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5617988
+Y2  - 2016/03/24/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Improvement of staggered grid finite difference algorithm
+AU  - Bai Yadong
+AU  - Feng Zhimin
+AU  - Yang Qingjie
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2015///
+PY  - 2015
+VL  - 37
+IS  - 6
+SP  - 709
+EP  - 715
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:5597201
+Y2  - 2016/03/10/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic modeling method of two phase medium utilizing staggered grid with optimal difference coefficients
+AU  - Zhang Jie
+AU  - Wu Guochen
+T2  - Progress in Geophysiscs
+DA  - 2015///
+PY  - 2015
+VL  - 30
+IS  - 5
+SP  - 2301
+EP  - 2311
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5581445
+Y2  - 2016/02/25/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation for stress disturbance features of coal beds during pulsating hydro-fracturing
+AU  - Lu Peiqing
+AU  - Li Gensheng
+AU  - Huang Zhongwei
+AU  - Tian Shouceng
+AU  - Shen Zhonghou
+AU  - Li Xiaojiang
+T2  - Journal of Vibration and Shock
+DA  - 2015///
+PY  - 2015
+VL  - 34
+IS  - 21
+SP  - 210
+EP  - 216
+LA  - en
+SN  - 1000-3835
+AN  - CSCD:5572407
+Y2  - 2016/02/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Investigation on high-accuracy pre-stack reverse-time migration for VTI medium
+AU  - Fang Xiuzheng
+AU  - Shi Ying
+AU  - Ke Xuan
+AU  - Gao Xincheng
+AU  - Jing Hongtao
+T2  - Progress in Geophysiscs
+DA  - 2015///
+PY  - 2015
+VL  - 30
+IS  - 4
+SP  - 1677
+EP  - 1684
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5529698
+Y2  - 2015/12/11/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The 3 D modeling of acoustic wave equation based on MPI+OpenMP
+AU  - Song Peng
+AU  - Xie Chuang
+AU  - Li Jinshan
+AU  - Tan Jun
+AU  - Liu Wei
+AU  - Tan Huiwen
+T2  - Periodical of Ocean University of China
+DA  - 2015///
+PY  - 2015
+VL  - 45
+IS  - 9
+SP  - 97
+EP  - 102,129
+LA  - en
+SN  - 1672-5174
+AN  - CSCD:5514951
+Y2  - 2015/11/26/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Rock physics modeling and elastic wave forward modeling methods in a three-dimensional azimuthally anisotropic medium of orthorhombic symmetry
+AU  - Li Yusheng
+AU  - Wu Guochen
+T2  - Acta Seismologica Sinica
+DA  - 2015///
+PY  - 2015
+VL  - 37
+IS  - 4
+SP  - 678
+EP  - 689
+LA  - en
+SN  - 0253-3782
+AN  - CSCD:5496752
+Y2  - 2015/11/05/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Reservoir moduli inversion and seismic reflection chracteristics analysis based on logging data
+AU  - Sun Chengyu
+AU  - Li Jingjing
+AU  - Tang Jie
+AU  - Zhang Xiaozhao
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2015///
+PY  - 2015
+VL  - 54
+IS  - 3
+SP  - 350
+EP  - 358
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:5439335
+Y2  - 2015/08/27/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The difference methods with variable grids seismic wave numerical simulation in multi-scale complex media
+AU  - Meng Fanshun
+AU  - Zhang Jie
+AU  - Li Yangsen
+T2  - Progress in Geophysiscs
+DA  - 2015///
+PY  - 2015
+VL  - 30
+IS  - 1
+SP  - 355
+EP  - 362
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5382198
+Y2  - 2015/06/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Rotated staggering grid forward modeling in fractured medium
+AU  - Wu Guochen
+AU  - Qin Haixu
+T2  - Acta Seismologica Sinica
+DA  - 2014///
+PY  - 2014
+VL  - 36
+IS  - 6
+SP  - 1075
+EP  - 1088
+LA  - en
+SN  - 0253-3782
+AN  - CSCD:5303378
+Y2  - 2015/03/13/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical modeling of seismic wave field in viscoelastic resonance Q media
+AU  - Luo Weiping
+AU  - Li Hongqi
+AU  - Shi Ning
+AU  - Wang Haiping
+T2  - Progress in Geophysiscs
+DA  - 2014///
+PY  - 2014
+VL  - 29
+IS  - 4
+SP  - 1727
+EP  - 1734
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5249068
+Y2  - 2014/12/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Multi-symplectic preissmann methods to compute the elastic wave equation
+AU  - Wang Junjie
+T2  - Progress in Geophysiscs
+DA  - 2014///
+PY  - 2014
+VL  - 29
+IS  - 4
+SP  - 1758
+EP  - 1765
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:5249073
+Y2  - 2014/12/18/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical calculation of three-dimensional elastic wave equation of piles staggered grid finite difference using method with variable step lengths
+AU  - Liu Huaxuan
+AU  - Liu Dongjia
+AU  - Lu Zhitang
+AU  - Tao Jun
+AU  - Jiang Jing
+T2  - Chinese Journal of Geotechnical Engineering
+DA  - 2014///
+PY  - 2014
+VL  - 36
+IS  - 9
+SP  - 1754
+EP  - 1760
+LA  - en
+SN  - 1000-4548
+AN  - CSCD:5243332
+Y2  - 2014/12/11/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Optimized staggered grid finite-difference numerical simulation of well seismic and analysis of numerical dispersion
+AU  - Zhang Yang
+AU  - Meng Fanshun
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2014///
+PY  - 2014
+VL  - 36
+IS  - 5
+SP  - 606
+EP  - 612
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:5240556
+Y2  - 2014/12/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Research progress on time-space domain finite-difference numerical solution and absorption boundary conditions of wave equation.
+AU  - Liu Yang
+T2  - Oil Geophysical Prospecting
+DA  - 2014///
+PY  - 2014
+VL  - 49
+IS  - 1
+SP  - 35
+EP  - 46
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:5087635
+Y2  - 2014/06/05/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Staggered grid finite difference scheme and coefficients deduction of any number of derivatives
+AU  - Yang Qingjie
+AU  - Liu Cai
+AU  - Geng Meixia
+AU  - Feng Xuan
+AU  - Guo Zhiqi
+AU  - Liu Yang
+T2  - Journal of Jilin University. Earth Science Edition
+DA  - 2014///
+PY  - 2014
+VL  - 44
+IS  - 1
+SP  - 375
+EP  - 385
+LA  - en
+SN  - 1671-5888
+AN  - CSCD:5057430
+Y2  - 2014/05/11/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Improving method for weak signals from deep mineral resources based on phased array sources
+AU  - Mi Shiwen
+AU  - Zhu Ziqiang
+AU  - Peng Lingxing
+T2  - The Chinese Journal of Nonferrous Metals
+DA  - 2013///
+PY  - 2013
+VL  - 23
+IS  - 9
+SP  - 2388
+EP  - 2395
+LA  - en
+SN  - 1004-0609
+AN  - CSCD:4959537
+Y2  - 2014/01/09/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The four-order runge-kutta method with weak numerical dispersion and acoustic wave-field simulation of two-dimension
+AU  - Zhang Chaoyuan
+AU  - Song Guojie
+T2  - Journal of Yunnan University. Natural Science
+DA  - 2013///
+PY  - 2013
+VL  - 35
+IS  - 6
+SP  - 731
+EP  - 737
+LA  - en
+SN  - 0258-7971
+AN  - CSCD:4980933
+Y2  - 2014/01/23/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The reverse-time migration method for pre-stack elastic wave based on a combined P+s source
+AU  - Qu Niannian
+AU  - Li Jiabin
+T2  - Geophysical and Geochemical Exploration
+DA  - 2013///
+PY  - 2013
+VL  - 37
+IS  - 5
+SP  - 859
+EP  - 865
+LA  - en
+SN  - 1000-8918
+AN  - CSCD:4953475
+Y2  - 2013/12/26/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Research advance in analogue-numerical simulation on the dynamic characteristics of in-seam seismic and its application
+AU  - Pi Jiaolong
+AU  - Teng Jiwen
+AU  - Yang Hui
+AU  - Liu Guodong
+AU  - Li Jianxin
+AU  - Li Songying
+T2  - Progress in Geophysiscs
+DA  - 2013///
+PY  - 2013
+VL  - 28
+IS  - 2
+SP  - 958
+EP  - 974
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4810052
+Y2  - 2013/06/27/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Prestack reverse time migration for elastic wave
+AU  - Zhou Xueming
+AU  - Li Qingchun
+AU  - Ma Ting
+T2  - Geophysical and Geochemical Exploration
+DA  - 2013///
+PY  - 2013
+VL  - 37
+IS  - 2
+SP  - 274
+EP  - 279
+LA  - en
+SN  - 1000-8918
+AN  - CSCD:4794825
+Y2  - 2013/06/06/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - High-order staggered finite-difference numerical simulation of while-drilling seismic wave field
+AU  - Deng Rui
+AU  - Zhang Liang
+T2  - Science & Technology Review
+DA  - 2012///
+PY  - 2012
+VL  - 30
+IS  - 8
+SP  - 45
+EP  - 50
+LA  - en
+SN  - 1000-7857
+AN  - CSCD:4512914
+Y2  - 1800/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - First-order quasi-p wave equation for cross-hole seismic wave simulation and the boundary condition by compact staggered-grid finite difference method
+AU  - Meng Fanshun
+AU  - Zhang Liang
+AU  - Li Jingyan
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2012///
+PY  - 2012
+VL  - 34
+IS  - 5
+SP  - 510
+EP  - 517
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:4643150
+Y2  - 2012/12/13/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical dispersion correction method and cases analysis in numerical modeling of rayleigh surface wave
+AU  - Feng Yun
+AU  - Zhou Zhusheng
+AU  - Sha Chun
+T2  - Journal of Central South University of Science and Technology
+DA  - 2012///
+PY  - 2012
+VL  - 43
+IS  - 6
+SP  - 2231
+EP  - 2237
+LA  - en
+SN  - 1672-7207
+AN  - CSCD:4611644
+Y2  - 2012/11/19/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic numerical simulation of carbonate reservoir
+AU  - Xiong Xiaojun
+AU  - He Zhenhua
+AU  - Lin Kai
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2012///
+PY  - 2012
+VL  - 34
+IS  - 4
+SP  - 406
+EP  - 410
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:4574956
+Y2  - 2012/10/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The research on imaging condition of reverse time migration
+AU  - Wang Juan
+AU  - Li Zhenchun
+AU  - Tao Li
+T2  - Progress in Geophysiscs
+DA  - 2012///
+PY  - 2012
+VL  - 27
+IS  - 3
+SP  - 1173
+EP  - 1182
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4576517
+Y2  - 2012/10/04/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Linear transformation of finite difference migration of GPR in anisotropic medium
+AU  - Dai Qianwei
+AU  - Zhang Bin
+AU  - Feng Deshan
+T2  - Journal of Central South University of Science and Technology
+DA  - 2012///
+PY  - 2012
+VL  - 43
+IS  - 5
+SP  - 1814
+EP  - 1820
+LA  - en
+SN  - 1672-7207
+AN  - CSCD:4549124
+Y2  - 2012/08/30/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The application of forward modeling technique in seismic acquisition design
+AU  - Wang Xiwen
+AU  - Qin Guangsheng
+AU  - Zhao Weifeng
+AU  - Ling Caixiang
+T2  - Progress in Geophysiscs
+DA  - 2012///
+PY  - 2012
+VL  - 27
+IS  - 2
+SP  - 642
+EP  - 650
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4523689
+Y2  - 2012/08/23/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of high accuracy seismic pure wave source
+AU  - Chen Keyang
+T2  - Lithologic Reservoirs
+DA  - 2012///
+PY  - 2012
+VL  - 24
+IS  - 1
+SP  - 84
+EP  - 91
+LA  - en
+SN  - 1673-8926
+AN  - CSCD:4476606
+Y2  - 2012/06/14/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Variable-grid numerical simulation of seismic wave propagation in visco-elastic media
+AU  - Li Xiaobo
+AU  - Dong Liangguo
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2012///
+PY  - 2012
+VL  - 51
+IS  - 1
+SP  - 1
+EP  - 10
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:4452169
+Y2  - 2012/05/24/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Optimal shannon singular kernel convolutional differentiator in seismic wave modeling
+AU  - Long Guihua
+AU  - Zhao Yubo
+AU  - Zhao Jiafu
+T2  - Acta Seismologica Sinica
+DA  - 2011///
+PY  - 2011
+VL  - 33
+IS  - 5
+SP  - 650
+EP  - 662
+LA  - en
+SN  - 0253-3782
+AN  - CSCD:4324370
+Y2  - 2011/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Prestack reverse-time depth migration of quasi-P wave equations in VTI media
+AU  - Han Linghe
+AU  - He Bingshou
+AU  - Zhang Huixing
+T2  - Acta Seismologica Sinica
+DA  - 2011///
+PY  - 2011
+VL  - 33
+IS  - 2
+SP  - 209
+EP  - 218
+LA  - en
+SN  - 0253-3782
+AN  - CSCD:4170723
+Y2  - 2011/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Finite difference modelling for vertical seismic profile in elastic media
+AU  - Zou Yanyan
+AU  - Xu Yixian
+AU  - Sha Chun
+AU  - Wang Limin
+T2  - Progress in Geophysiscs
+DA  - 2011///
+PY  - 2011
+VL  - 26
+IS  - 6
+SP  - 1959
+EP  - 1967
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4424958
+Y2  - 2012/05/03/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Review on the seismic wavefield forward modelling
+AU  - Zhu Duolin
+AU  - Bai Chaoying
+T2  - Progress in Geophysiscs
+DA  - 2011///
+PY  - 2011
+VL  - 26
+IS  - 5
+SP  - 1588
+EP  - 1599
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4404826
+Y2  - 2012/04/05/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Research on the analogy method of micro-electro-mechanical system digital geophone
+AU  - Zhang Xiaodan
+AU  - Ke Xizheng
+AU  - Zhang Zhiyu
+AU  - Zhang Qi
+T2  - Mechanical Science and Technology
+DA  - 2011///
+PY  - 2011
+VL  - 30
+IS  - 9
+SP  - 1592
+EP  - 1596
+LA  - en
+SN  - 1003-8728
+AN  - CSCD:4308860
+Y2  - 2011/12/30/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Several key issues of finite-difference seismic wave numerical simulation
+AU  - LI Guoping
+AU  - YAO Fengchang
+AU  - SHI Yumei
+AU  - HUANG Wenfeng
+AU  - CHENG Limin
+T2  - Progress in Geophysiscs
+DA  - 2011///
+PY  - 2011
+VL  - 26
+IS  - 2
+SP  - 469
+EP  - 476
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4208986
+Y2  - 2011/11/10/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - High-resolution finite volume method simulation wave propagation for 2D acoustic wave equation
+AU  - MI Tieliang
+AU  - YANG Huizhu
+T2  - Progress in Geophysiscs
+DA  - 2011///
+PY  - 2011
+VL  - 26
+IS  - 2
+SP  - 557
+EP  - 564
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4208996
+Y2  - 2011/11/10/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward seismic modeling and its response of point-reef reservoir in amudarya area of turkmenistan
+AU  - Zhang Wenqi
+AU  - Liu Xueqing
+AU  - Zhang Ming
+AU  - Xu Haixia
+AU  - Wang Yanmei
+AU  - Wu Guoqiong
+AU  - Wang Zhaohui
+AU  - Song Xiuzhen
+T2  - Journal of Oil and Gas Technology
+DA  - 2011///
+PY  - 2011
+VL  - 33
+IS  - 1
+SP  - 72
+EP  - 75,167
+LA  - en
+SN  - 1000-9752
+AN  - CSCD:4382036
+Y2  - 2011/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation analysis of interwell elastic wave field scattering characteristics
+AU  - CHEN Keyang
+T2  - Lithologic Reservoirs
+DA  - 2011///
+PY  - 2011
+VL  - 23
+IS  - 3
+SP  - 91
+EP  - 96
+LA  - en
+SN  - 1673-8926
+AN  - CSCD:4241558
+Y2  - 2011/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Geological modelling and seismic wave forward modelling in 3D cavity reservoir
+AU  - MIN Xiao-gang
+AU  - CHEN Kai-yuan
+AU  - GU Han-ming
+T2  - Progress in Geophysiscs
+DA  - 2011///
+PY  - 2011
+VL  - 26
+IS  - 4
+SP  - 1288
+EP  - 1297
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4332352
+Y2  - 2011/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Reverse-time depth migration of two way acoustic wave equations
+AU  - He Bingshou
+AU  - Zhang Huixing
+AU  - Fan Guomiao
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2010///
+PY  - 2010
+VL  - 32
+IS  - 2
+SP  - 113
+EP  - 119
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:3935554
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Reverse-time depth migration of two way acoustic equations and its parallel algorithm
+AU  - HE Bing-shou
+AU  - ZHANG Hui-xing
+AU  - Han Yue
+T2  - Journal of China Coal Society
+DA  - 2010///
+PY  - 2010
+VL  - 35
+IS  - 3
+SP  - 458
+EP  - 462
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:3857533
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of fore detecting with seismic in coal roadway and study of wave field characteristics
+AU  - Yang Sitong
+AU  - Cheng Jiulong
+T2  - Journal of China Coal Society
+DA  - 2010///
+PY  - 2010
+VL  - 35
+IS  - 10
+SP  - 1633
+EP  - 1637
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:4063226
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic wave field modeling for dipping fracture medium with two groups of arbitrary included angle
+AU  - Wang Yueying
+AU  - Sun Zandong
+AU  - Bai Haijun
+T2  - Oil Geophysical Prospecting
+DA  - 2010///
+PY  - 2010
+VL  - 45
+IS  - 1
+SP  - 47
+EP  - 54
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3949832
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Optimized difference coefficient method seismic wave field numerical simulation in vertical transverse isotropic medium
+AU  - Du Qizhen
+AU  - Bai Qingyun
+AU  - Li Bin
+T2  - Oil Geophysical Prospecting
+DA  - 2010///
+PY  - 2010
+VL  - 45
+IS  - 2
+SP  - 170
+EP  - 176
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3949851
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Imaging conditions for two-way acoustic wave equation pre-stack reverse-time depth migration
+AU  - He Bingshou
+AU  - Zhang Huixing
+AU  - Wei Xiucheng
+AU  - Chen Meinian
+T2  - Oil Geophysical Prospecting
+DA  - 2010///
+PY  - 2010
+VL  - 45
+IS  - 2
+SP  - 237
+EP  - 243
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3949862
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - First-order quasi-P wave equation forward modeling and boundary conditions in VTI medium
+AU  - Han Linghe
+AU  - He Bingshou
+T2  - Oil Geophysical Prospecting
+DA  - 2010///
+PY  - 2010
+VL  - 45
+IS  - 6
+SP  - 819
+EP  - 825,936
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:4103409
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modelling of elastic wave equation with coarse-grained parallel algorithm
+AU  - He Bingshou
+AU  - Zhang Huixing
+AU  - Han Linghe
+T2  - Progress in Geophysiscs
+DA  - 2010///
+PY  - 2010
+VL  - 25
+IS  - 2
+SP  - 650
+EP  - 656
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:3899229
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical modelling of seismic wave fields in anisotropic media by using an optimal convolutional differentiator
+AU  - Zhu Tong
+AU  - Li Xiaofan
+AU  - Zhang Meigen
+AU  - Long Guihua
+T2  - Progress in Geophysiscs
+DA  - 2010///
+PY  - 2010
+VL  - 25
+IS  - 5
+SP  - 1568
+EP  - 1576
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:4050209
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation and wave field analysis of 3-D azimuthal anisotropy media
+AU  - WANG Ning
+AU  - L(U) Xi-hua
+AU  - YAN Lei
+AU  - MIAO Chang-sheng
+T2  - World Geology
+DA  - 2010///
+PY  - 2010
+VL  - 29
+IS  - 1
+SP  - 130
+EP  - 138
+LA  - en
+SN  - 1004-5589
+AN  - CSCD:3846333
+Y2  - 2010/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Study on numerical simulation met-hods of forward tunnel seismic pre-diction synthetic record
+AU  - WU Wei
+AU  - YUE Jian-hua
+AU  - DENG Shuai-qi
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2009///
+PY  - 2009
+VL  - 31
+IS  - 1
+SP  - 15
+EP  - 19
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:3491422
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic modeling of scalar seismic wave propagation with finitedifference scheme in frequency-space domain.
+AU  - Ren Haoran
+AU  - Wang Huazhong
+AU  - Gong Ting
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2009///
+PY  - 2009
+VL  - 48
+IS  - 1
+SP  - 20
+EP  - 26
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:3493029
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic modeling method for shallow seismic exploration of buried active fault
+AU  - LAN Xiao-wen
+AU  - YAN Xin-fei
+AU  - WU He-zhen
+AU  - TIAN Jia-yong
+AU  - NIU Bin-hua
+T2  - Geoscience
+DA  - 2009///
+PY  - 2009
+VL  - 23
+IS  - 6
+SP  - 1160
+EP  - 1166
+LA  - en
+SN  - 1000-8527
+AN  - CSCD:3789441
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic wavefield simulation of VTI medium under combined absorption condition
+AU  - Du Qi-zhen
+AU  - Li Bin
+T2  - Oil Geophysical Prospecting
+DA  - 2009///
+PY  - 2009
+VL  - 44
+IS  - 2
+SP  - 173
+EP  - 178
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3524205
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Finite difference highorder weighted-.averaging operator for frequency-space domain qP wave in 3-D VTI media
+AU  - DU Xiang-dong
+AU  - LIU Jun-rong
+AU  - QI Yan-ping
+AU  - WU Guo-chen
+AU  - LIU Yi-ke
+T2  - Progress in Geophysiscs
+DA  - 2009///
+PY  - 2009
+VL  - 24
+IS  - 1
+SP  - 211
+EP  - 222
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:3559883
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Three methods of wave equation forward modeling and comparisons
+AU  - PI Hong-mei
+AU  - JIANG Xian-yi
+AU  - LIU Cai
+AU  - WANG Cheng-xiang
+AU  - JIANG Shao-hui
+T2  - Progress in Geophysiscs
+DA  - 2009///
+PY  - 2009
+VL  - 24
+IS  - 2
+SP  - 391
+EP  - 397
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:3580432
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Improvement to the staggered-grid high-order difference method of one-order elastic wave equation
+AU  - LI Meng
+T2  - Progress in Geophysiscs
+DA  - 2009///
+PY  - 2009
+VL  - 24
+IS  - 3
+SP  - 1065
+EP  - 1068
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:3751167
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - NAmerical modeling of rayleigh wave using high-accuracy finite-difference method and wave field analysis
+AU  - ZHANG Da-zhou
+AU  - XIONG Zhang-qiang
+AU  - GU Han-ming
+T2  - Progress in Geophysiscs
+DA  - 2009///
+PY  - 2009
+VL  - 24
+IS  - 4
+SP  - 1313
+EP  - 1319
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:3682460
+Y2  - 2009/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Seismic forward modeling and its response of dolomite peleokarst reservoir in tazhong area of China
+AU  - YANG Fengli
+AU  - WU Jianxun
+AU  - DONG Liangguo
+T2  - Journal of Tongji University. Natural Science
+DA  - 2008///
+PY  - 2008
+VL  - 36
+IS  - 12
+SP  - 1724
+EP  - 1729
+LA  - en
+SN  - 0253-374X
+AN  - CSCD:3476205
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Signal restoration in nmneral simulation of seismic wave field
+AU  - He Baoqing
+AU  - Wang Qiucheng
+AU  - Cai Xiwei
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2008///
+PY  - 2008
+VL  - 47
+IS  - 4
+SP  - 357
+EP  - 360
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:3344401
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Forward modeling of seismic wave fields in complex anisotropic media using finite difference method
+AU  - ZHANG Huixing
+AU  - HE Bingshou
+AU  - Zhang Jing
+AU  - YUAN Chunfang
+T2  - Journal of China Coal Society
+DA  - 2008///
+PY  - 2008
+VL  - 33
+IS  - 11
+SP  - 1257
+EP  - 1262
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:3463190
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - High-order staggered-grid finite difference numerical modeling for P-SV wave propagation in heterogeneous transversely isotropic media
+AU  - HUANG Yijian
+T2  - Northwestern Seismological Journal
+DA  - 2008///
+PY  - 2008
+VL  - 30
+IS  - 1
+SP  - 11
+EP  - 16
+LA  - en
+SN  - 1000-0844
+AN  - CSCD:3247858
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numeric simulation of 3-component cross-hole seismic surveying wavefield in VTI media
+AU  - Zhu Guangming
+AU  - Li Guihua
+AU  - Zhang Wenbo
+T2  - Oil Geophysical Prospecting
+DA  - 2008///
+PY  - 2008
+VL  - 43
+IS  - 2
+SP  - 201
+EP  - 206
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3379331
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Prestack reverse-time depth migration of two acoustic wave equation and comparison between both
+AU  - He Bing-shou
+AU  - Zhang Hui-xin
+AU  - Han Ling-he
+AU  - Zhang Jing
+T2  - Oil Geophysical Prospecting
+DA  - 2008///
+PY  - 2008
+VL  - 43
+IS  - 6
+SP  - 656
+EP  - 661,684
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3499387
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Variable-grid high-order finite-different numeric simulation of first-order elastic wave equation
+AU  - Li Zhen-chun
+AU  - Zhang Hui
+AU  - Zhang Hua
+T2  - Oil Geophysical Prospecting
+DA  - 2008///
+PY  - 2008
+VL  - 43
+IS  - 6
+SP  - 711
+EP  - 716
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3499396
+Y2  - 2008/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - General expression and modeling of 3D tilted transversely isotropy media in circle coordinate
+AU  - ZHU Zhaolin
+AU  - MA Zaitian
+AU  - YANG Wencai
+T2  - Journal of Tongji University. Natural Science
+DA  - 2007///
+PY  - 2007
+VL  - 35
+IS  - 11
+SP  - 1556
+EP  - 1561
+LA  - en
+SN  - 0253-374X
+AN  - CSCD:3014507
+Y2  - 2007/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Review of seismic wave numerical modeling methods
+AU  - LI Xinfu
+AU  - LI Xiaofan
+AU  - ZHANG Meigen
+T2  - Journal of Disaster Prevention and Mitigation Engineering
+DA  - 2007///
+PY  - 2007
+VL  - 27
+IS  - 2
+SP  - 241
+EP  - 248
+LA  - en
+SN  - 1672-2132
+AN  - CSCD:2961294
+Y2  - 2007/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numeric simulation of elastic wavefield separation by staggering grid high-order finite-difference algorithm
+AU  - Li Zhenchun
+AU  - Zhang Hua
+AU  - Liu Qingming
+AU  - Han Wengong
+T2  - Oil Geophysical Prospecting
+DA  - 2007///
+PY  - 2007
+VL  - 42
+IS  - 5
+SP  - 510
+EP  - 515
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3053866
+Y2  - 2007/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numeric simulation by grid-various finite-difference elastic wave equation
+AU  - Zhu Shengwang
+AU  - Qu Shouli
+AU  - Wei Xiucheng
+AU  - Liu Chunyuan
+T2  - Oil Geophysical Prospecting
+DA  - 2007///
+PY  - 2007
+VL  - 42
+IS  - 6
+SP  - 634
+EP  - 639
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:3053887
+Y2  - 2007/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Wave equation modeling with implicit difference technique
+AU  - Zhu Shengwang
+AU  - Wei Xiucheng
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2006///
+PY  - 2006
+VL  - 45
+IS  - 2
+SP  - 151
+EP  - 156
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:2461485
+Y2  - 2006/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical solutions of quasi-P wave equations in VTI media
+AU  - HE Bingshou
+AU  - ZHANG Huixing
+T2  - Journal of China Coal Society
+DA  - 2006///
+PY  - 2006
+VL  - 31
+IS  - 4
+SP  - 446
+EP  - 450
+LA  - en
+SN  - 0253-9993
+AN  - CSCD:2458888
+Y2  - 2006/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The outline and general comments about the advance of the  geophysics project implemented in daqing oiifieid
+AU  - LI Youming
+T2  - Progress in Geophysiscs
+DA  - 2006///
+PY  - 2006
+VL  - 21
+IS  - 1
+SP  - 135
+EP  - 142
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:2307892
+Y2  - 2006/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Study on seismic wave field numerical simulation in transverse isotropic medium
+AU  - LI Jingye
+AU  - CHEN Xiaohong
+T2  - Progress in Geophysiscs
+DA  - 2006///
+PY  - 2006
+VL  - 21
+IS  - 3
+SP  - 700
+EP  - 705
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:2422163
+Y2  - 2006/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of elastic wave equation in 3-D isotropic media with staggered-grid high-order difference method
+AU  - Pei Zhenglin
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2005///
+PY  - 2005
+VL  - 44
+IS  - 4
+SP  - 308
+EP  - 315
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:2001805
+Y2  - 2005/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The wave field characteristics in 2-D elastic random media
+AU  - Yao Yao
+AU  - Xi Xian
+T2  - Progress in Geophysiscs
+DA  - 2005///
+PY  - 2005
+VL  - 20
+IS  - 1
+SP  - 147
+EP  - 154
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:1912198
+Y2  - 2005/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Random cavity medium model and the wave field simulation
+AU  - Xi Xian
+AU  - Yao Yao
+AU  - Gu Hanming
+T2  - Progress in Geophysiscs
+DA  - 2005///
+PY  - 2005
+VL  - 20
+IS  - 2
+SP  - 365
+EP  - 369
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:2023162
+Y2  - 2005/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The characteristic frequency of the elastic random medium models
+AU  - Xi Xian
+AU  - Yao Yao
+T2  - Progress in Geophysiscs
+DA  - 2005///
+PY  - 2005
+VL  - 20
+IS  - 3
+SP  - 681
+EP  - 687
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:2017419
+Y2  - 2005/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Regionalized multi-scale random medium model and its wavefield analysis
+AU  - Yao Yao
+AU  - Xi Xian
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2004///
+PY  - 2004
+VL  - 43
+IS  - 1
+SP  - 1
+EP  - 7
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:1361632
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical modeling of coal converted waves and its application
+AU  - Wang Lei
+AU  - He Bingshou
+T2  - Geophysical Prospecting for Petroleum
+DA  - 2004///
+PY  - 2004
+VL  - 43
+IS  - 5
+SP  - 475
+EP  - 478
+LA  - en
+SN  - 1000-1441
+AN  - CSCD:1651250
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Three-dimensional numerical simulation of elastic wave propagation in 3-D anisotropic media with staggered-grid high-order difference method
+AU  - Pei Zhenglin
+T2  - Journal of the University of Petroleum, China
+DA  - 2004///
+PY  - 2004
+VL  - 28
+IS  - 5
+SP  - 23
+EP  - 29
+LA  - en
+SN  - 1000-5870
+AN  - CSCD:1651319
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Wavefield characters of 2-D elastic random medi-um.
+AU  - Xi Xian
+AU  - Yao Yao
+T2  - Oil Geophysical Prospecting
+DA  - 2004///
+PY  - 2004
+VL  - 39
+IS  - 6
+SP  - 679
+EP  - 685
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:1796757
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The wave field characteristics of 2-D transversely isotropic elastic random medium
+AU  - Xi Xian
+AU  - Yao Yao
+T2  - Progress in Geophysiscs
+DA  - 2004///
+PY  - 2004
+VL  - 19
+IS  - 4
+SP  - 924
+EP  - 932
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:1804423
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Numerical simulation of seismic wave propagation
+AU  - Pei Zhenglin
+AU  - Mao Yongguang
+T2  - Progress in Geophysiscs
+DA  - 2004///
+PY  - 2004
+VL  - 19
+IS  - 4
+SP  - 933
+EP  - 941
+LA  - en
+SN  - 1004-2903
+AN  - CSCD:1804437
+Y2  - 2004/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Preliminary practice of common reflection surface stack based upon simulating data
+AU  - Yang Kai
+AU  - Xu Weiya
+AU  - Wang Huazhong
+T2  - Journal of Tongji University
+DA  - 2003///
+PY  - 2003
+VL  - 31
+IS  - 3
+SP  - 309
+EP  - 313
+LA  - en
+SN  - 0253-374X
+AN  - CSCD:1281086
+Y2  - 2003/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Studies on seismic waves
+AU  - Zhang Haiming
+AU  - Chen Xiaofei
+T2  - Acta Seismologica Sinica
+DA  - 2003///
+PY  - 2003
+VL  - 25
+IS  - 5
+SP  - 465
+EP  - 474
+LA  - en
+SN  - 0253-3782
+AN  - CSCD:1162929
+Y2  - 2003/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - The reverse-time migration of elastic wave equation and its imaging conditionin transverse isotropic media
+AU  - Li Guofa
+AU  - Xong Jinliang
+AU  - He Bingshou
+T2  - Computing Techniques for Geophysical and Geochemical Exploration
+DA  - 2002///
+PY  - 2002
+VL  - 24
+IS  - 4
+SP  - 289
+EP  - 293,327
+LA  - en
+SN  - 1001-1749
+AN  - CSCD:1146028
+Y2  - 2002/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Pre-stack reverse time migration of elastic wave equation
+AU  - Zhang Huixing
+AU  - Ning Shunian
+T2  - Journal of China University of Mining & Technology
+DA  - 2002///
+PY  - 2002
+VL  - 31
+IS  - 5
+SP  - 371
+EP  - 375
+LA  - en
+SN  - 1000-1964
+AN  - CSCD:1075509
+Y2  - 2002/01/01/
+KW  - /unread
+ER  - 
+
+TY  - JOUR
+TI  - Prestack wave equation datum correction from non-flat surface with finite-difference scheme
+AU  - Yang Kai
+T2  - Oil Geophysical Prospecting
+DA  - 2002///
+PY  - 2002
+VL  - 37
+IS  - 2
+SP  - 154
+EP  - 162
+LA  - en
+SN  - 1000-7210
+AN  - CSCD:1045978
+Y2  - 2002/01/01/
+KW  - /unread
+ER  - 
+
